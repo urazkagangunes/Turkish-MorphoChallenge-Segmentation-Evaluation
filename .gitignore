@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large/checkpoint files
+*.pt
+*.ckpt
+*.bin
+*.model
+*.pth
+
+# Logs/temp
+*.log
+tmp/
+temp/
+
+
+2024.loresmt-1.9.pdf
+
+
+2024.loresmt-1.9.pdf
